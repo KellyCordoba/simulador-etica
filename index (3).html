@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qué harías si fueras Pedro</title>
+<meta name="claude:search" content="Simulador interactivo en español sobre un caso de ética profesional y protección de datos. La persona toma tres decisiones, ve escenarios posibles y los principios en juego, y al final consulta el análisis del grupo.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#14213d;--mut:#5a6478;--line:#dfe3ec;--acc:#1d4584;--soft:#eef3fb;--navy:#0e2245;--gold:#d9a93f;--ok:#1b7045;--mid:#8a5d06;--bad:#a3322c}
+@media (prefers-color-scheme:dark){:root{--bg:#0d121c;--card:#151c2a;--ink:#e9edf5;--mut:#a5afc2;--line:#29334a;--acc:#93b7f5;--soft:#1b253a;--navy:#0a1830;--ok:#72d3a2;--mid:#e8ba5f;--bad:#f2958f}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold);padding:44px 20px 84px}
+.wrap{max-width:860px;margin:0 auto}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;line-height:1.2}
+h1{font-size:clamp(2rem,5vw,3rem);margin:.25em 0}h2{font-size:1.6rem;margin:0 0 .5em}h3{font-size:1rem;margin:0 0 .25em}h4{margin:32px 0 12px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.eyebrow{color:var(--gold);font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.team{margin-top:20px;font-size:.85rem;color:#c3cde0}
+main{max-width:860px;margin:-52px auto 0;padding:0 16px 56px}
+a{color:var(--acc)}.mut{color:var(--mut);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,40px);box-shadow:0 12px 32px rgba(10,24,48,.1)}
+.bar{display:flex;gap:6px;margin-bottom:22px}.bar i{flex:1;height:5px;border-radius:3px;background:var(--line)}.bar i.on{background:var(--acc)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.tile{background:var(--soft);border-radius:12px;padding:16px}.tile p{margin:0;font-size:.92rem}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.num{font:700 1.5rem "Source Serif 4",serif;color:var(--acc)}
+button{font:inherit;font-weight:500;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:12px 20px}
+button:hover,button:focus-visible{border-color:var(--acc);background:var(--soft)}
+.op{display:flex;gap:14px;align-items:center;width:100%;text-align:left;margin-top:10px;padding:15px 16px}
+.op span{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--acc);font-weight:700;font-size:.85rem}
+.op[aria-pressed=true]{border:2px solid var(--acc);background:var(--soft)}.op[aria-pressed=true] span{background:var(--acc);color:var(--card)}
+.go,.go:hover,.go:focus-visible{background:var(--acc);color:var(--card);border-color:var(--acc);margin:20px 10px 0 0}
+.go:hover{filter:brightness(1.12)}.go:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sec{margin:20px 10px 0 0}
+.fb{border:1px solid var(--line);border-left:5px solid;border-radius:12px;padding:16px 20px;margin-top:20px}.fb p{margin:.4em 0}
+.ok{border-left-color:var(--ok)}.ok b.v{color:var(--ok)}.mid{border-left-color:var(--mid)}.mid b.v{color:var(--mid)}.bad{border-left-color:var(--bad)}.bad b.v{color:var(--bad)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Simulador de decisiones éticas · Caso 3</div>
+<h1>¿Qué harías si fueras Pedro?</h1>
+<p>«El nuevo gerente»: protección de datos personales en TecnoSoluciones.</p>
+<div class="team">Grupo 5 · Kelly Córdoba Vega · Nelson Cárdenas Contreras · Luis Miguel Castillo Silva<br>Ética profesional y códigos deontológicos · Profesor Andrés Sandoval</div>
+</div></header>
+<main>
+<div id="app" class="card" aria-live="polite"></div>
+<noscript><p>Este simulador necesita JavaScript.</p></noscript>
+</main>
+<script>
+const S=[
+{t:"El hallazgo",x:"Pedro administra las bases de datos, los usuarios y la infraestructura. Descubre que la empresa recopila datos personales de los empleados sin su consentimiento y los usa para fines ajenos al trabajo, incluida su venta a terceros.",o:[
+["Guardar silencio para proteger el empleo","bad","Escenario posible: el conflicto inmediato se evita, pero la venta de datos continúa y los empleados quedan expuestos a fraude, discriminación y pérdida de control sobre su información. Callar normaliza la práctica.","Responsabilidad, prevención del daño e integridad."],
+["Copiar la base de datos y publicarla como prueba","bad","Escenario posible: la denuncia se hace visible, pero expone de nuevo a las mismas personas que Pedro quería proteger y puede acarrearle consecuencias legales.","Privacidad, confidencialidad y proporcionalidad."],
+["Verificar los hechos y documentar solo lo necesario","ok","Pedro confirma qué datos se usan, para qué y con qué autorización, sin extraer información masivamente. Así actúa con evidencia y no con suposiciones.","Privacidad, transparencia y responsabilidad. ACM 1.6."]]},
+{t:"A quién acudir",x:"Pedro verificó los hechos y confirmó el uso indebido. ¿Qué hace con esa información?",o:[
+["Comentarlo informalmente con sus compañeros","bad","Escenario posible: surgen rumores, nadie con autoridad responde y la evidencia queda comprometida.","Confidencialidad y debido proceso."],
+["Reportar por escrito a privacidad, cumplimiento o jurídica","ok","Queda constancia y la organización puede suspender el uso cuestionado y corregir controles. Si no hay respuesta adecuada, Pedro puede acudir a la autoridad competente, como la Superintendencia de Industria y Comercio (SIC).","Integridad, transparencia y rendición de cuentas. ACM 1.2 y 1.7."],
+["Decírselo solo de palabra al gerente","mid","Es un primer paso, pero sin registro el asunto puede ignorarse y Pedro no tiene cómo demostrar que advirtió el riesgo.","Trazabilidad y responsabilidad."]]},
+{t:"El cargue de contratos",x:"Un episodio distinto: un abogado saliente le pide a Pedro que le permita terminar un reporte de contratos en una plataforma del gobierno. En el relato, Pedro acepta, y el abogado que llega pregunta por qué se cargó información sin su autorización. ¿Qué habrías hecho tú?",o:[
+["Permitirlo, porque técnicamente puedo hacerlo","bad","Tener acceso no equivale a estar autorizado. Escenario posible: nadie puede establecer con claridad quién cargó qué ni con qué permiso.","Autorización y trazabilidad."],
+["Confirmar por escrito con quien puede autorizar","ok","Se verifica el alcance, la vigencia de los permisos y queda registro. El reemplazo de personal no genera dudas sobre lo ocurrido.","Responsabilidad, seguridad y transparencia."],
+["Negarme sin dar explicación ni escalar","mid","Evita una operación dudosa, pero puede dejar un reporte oficial incompleto. Falta remitir la solicitud a quien decide.","Prudencia, sin colaboración suficiente."]]}];
+const Q=[
+["¿Qué principios deben guiar la ciencia de datos?","Privacidad, autonomía, confidencialidad, transparencia, integridad, justicia, responsabilidad y prevención del daño."],
+["¿Cómo influyen en el liderazgo?","Obligan a evaluar impactos, justificar decisiones, escuchar a los afectados y rendir cuentas, no solo a mirar resultados económicos."],
+["¿Por qué importa comprenderlos para decidir?","Permiten reconocer un dilema a tiempo y ponderar a todos los afectados antes de actuar."],
+["¿Cómo pueden aplicarlos los líderes?","Con finalidades definidas, autorizaciones válidas, minimización de datos, control de accesos, auditoría, supervisión de terceros y canales de denuncia sin represalias."],
+["¿Qué desafíos enfrentan?","Presión por resultados, asimetría de poder e información, usos secundarios no autorizados, responsabilidad difusa y temor a represalias."],
+["¿Es necesario un código deontológico?","Sí, como marco compartido de deberes, pero no basta por sí solo. Debe construirse con los grupos de interés y acompañarse de formación, canales seguros, seguimiento y actualización."]];
+const L={ok:"Actuación recomendada",mid:"Insuficiente",bad:"Riesgosa"};
+const app=document.getElementById("app");let i=0,pick=[];
+function h(s){app.innerHTML=s;app.querySelector("h2").tabIndex=-1}
+function top_(){app.querySelector("h2").focus({preventScroll:true});app.scrollIntoView()}
+function intro(){h(`<h2>Una decisión, varias responsabilidades</h2><p>Asume el papel de Pedro. En cada situación elige cómo actuar y observa el escenario que se desprende y los principios en juego.</p><div class="grid">${S.map((s,n)=>`<div class="tile"><div class="num">0${n+1}</div><h3>${s.t}</h3></div>`).join("")}</div><button class="go" data-a="start">Iniciar simulación</button><button class="sec" data-a="end">Ver el análisis</button>`)}
+function step(){const s=S[i],p=pick[i];let f="";if(p!=null){const o=s.o[p];f=`<div class="fb ${o[1]}"><b class="v">${L[o[1]]}</b><p>${o[2]}</p><p class="mut"><b>En juego:</b> ${o[3]}</p></div><button class="go" data-a="next">${i<2?"Siguiente decisión":"Ver el análisis"}</button>`}
+h(`<div class="bar" aria-hidden="true">${S.map((_,n)=>`<i class="${n<=i?"on":""}"></i>`).join("")}</div><p class="mut">Decisión ${i+1} de 3</p><h2>${s.t}</h2><p>${s.x}</p>${s.o.map((o,k)=>`<button class="op" data-k="${k}" aria-pressed="${p===k}"><span>${"ABC"[k]}</span>${o[0]}</button>`).join("")}${f}`)}
+function end(){const mine=pick.length?`<h4>Tu recorrido</h4><ul>${S.map((s,n)=>pick[n]!=null?`<li>${s.t}: ${s.o[pick[n]][0]} (<b>${L[s.o[pick[n]][1]].toLowerCase()}</b>)</li>`:"").join("")}</ul>`:"";
+h(`<h2>Análisis del grupo</h2>${mine}<p>Pedro no debería participar en usos de datos sin fundamento legítimo ni callar ante un riesgo conocido. La competencia técnica no basta: hay que actuar con evidencia, proporcionalidad y dentro de lo autorizado.</p><p>Esa misma noche Pedro fue desvinculado sin explicación, lo que evidencia una falta de transparencia y de responsabilidad de la gerencia con su colaborador.</p><h4>Preguntas orientadoras</h4><div class="grid">${Q.map(q=>`<div class="tile"><h3>${q[0]}</h3><p>${q[1]}</p></div>`).join("")}</div>
+<h4>Aportes del foro</h4><div class="grid two"><div class="tile"><h3>Sentido social</h3><p>Detrás de cada dato suele haber una persona. La profesión se define también por el bien que aporta a la sociedad y por a quién sirven sus modelos.</p></div><div class="tile"><h3>Principios y coherencia</h3><p>Privacidad, justicia, transparencia, responsabilidad y honestidad, con coherencia entre pensamiento, palabra y acción.</p></div><div class="tile"><h3>Liderazgo participativo</h3><p>Criterios construidos mediante el diálogo y un ambiente donde se pueda cuestionar sin miedo.</p></div><div class="tile"><h3>Código deontológico</h3><p>Es necesario como punto de partida, acompañado de formación y revisión constante, porque cumplir normas no basta.</p></div></div>
+<h4>Marco de referencia</h4><p>Constitución Política, artículo 15. La Ley 1581 de 2012 exige, entre otros, finalidad, libertad, transparencia, seguridad y confidencialidad, y como regla general autorización previa, expresa e informada. Recopilar y vender datos de empleados sin su consentimiento, como describe el caso, contradice estos principios.</p>
+<h4>Referencias</h4><ul class="mut"><li>ACM (2018). <a href="https://www.acm.org/code-of-ethics">Code of Ethics and Professional Conduct</a>.</li><li>Colombia (1991). Constitución Política, art. 15.</li><li>Congreso de Colombia (2012). Ley Estatutaria 1581.</li><li>Ibarra Rosales, G. (2007). Ética y valores profesionales. Reencuentro, (49), 43–50.</li><li>Pontificia Universidad Javeriana (2026). Módulo 4, Unidad 1 y documento de casos.</li><li>Velarde Dávila, L. (2018). Reflexiones sobre la profesión, la deontología y la ética. Review of Global Management, 3(1), 113–116.</li></ul><button class="go" data-a="reset">Volver a empezar</button>`)}
+app.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const a=b.dataset.a;
+if(b.dataset.k!=null){pick[i]=+b.dataset.k;step();app.querySelector(".go").focus({preventScroll:true});return}
+if(a==="start"){i=0;step()}else if(a==="next"){i++;i<3?step():end()}else if(a==="end")end();else{i=0;pick=[];intro()}top_()});
+intro();
+</script>
+</body>
+</html>
